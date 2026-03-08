@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "merida"
+version = "0.1.0"
+description = "Spatial memory research scaffold for agent long-term memory experiments."
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "requests>=2.32.0",
+]
+
+[project.scripts]
+merida = "merida.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["merida"]
